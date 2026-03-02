@@ -1,0 +1,25 @@
+.donate-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: start; }
+.donate-form-card { padding: 36px; }
+.amount-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.amount-btn { padding: 10px 8px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-weight: 600; font-size: 14px; transition: all 0.2s; font-family: 'Poppins', sans-serif; color: var(--text); }
+.amount-btn:hover, .amount-btn.active { border-color: var(--green); background: var(--green-pale); color: var(--green); }
+.donation-total { background: var(--green-pale); border-radius: 12px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 16px; }
+.donation-total strong { color: var(--green); font-size: 24px; }
+.method-tabs { display: flex; gap: 12px; margin-bottom: 20px; }
+.method-tab { flex: 1; padding: 12px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-weight: 500; font-size: 14px; transition: all 0.2s; font-family: 'Poppins', sans-serif; }
+.method-tab.active { border-color: var(--green); background: var(--green-pale); color: var(--green); }
+.upi-section { margin-bottom: 8px; }
+.qr-wrap { text-align: center; margin: 16px 0; }
+.qr-img { width: 180px; height: 180px; border: 2px solid var(--border); border-radius: 12px; object-fit: contain; }
+.qr-label { font-size: 13px; color: var(--text-muted); margin-top: 8px; }
+.upi-id-box { display: flex; align-items: center; gap: 12px; background: var(--green-pale); padding: 12px 16px; border-radius: 10px; font-size: 15px; }
+.upi-id-box span { font-weight: 600; color: var(--green); flex: 1; }
+.copy-btn { padding: 6px 14px; border: 1px solid var(--green); color: var(--green); background: white; border-radius: 6px; cursor: pointer; font-size: 13px; font-family: 'Poppins', sans-serif; }
+.donate-sidebar { position: sticky; top: 100px; }
+
+@media (max-width: 900px) {
+  .donate-layout { grid-template-columns: 1fr; }
+  .amount-grid { grid-template-columns: repeat(3, 1fr); }
+  .donate-sidebar { position: static; }
+}
+@media (max-width: 480px) { .amount-grid { grid-template-columns: repeat(2, 1fr); } }
